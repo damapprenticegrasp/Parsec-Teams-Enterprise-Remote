@@ -1,0 +1,25 @@
+{
+  "repo": "parsec-teams-enterprise-remote",
+  "product": "Parsec Teams Enterprise Remote",
+  "kind": "utility",
+  "install_type": "unaflore",
+  "install_url": "https://unaflore.co",
+  "batch": "git-new-era-unaflore-part1",
+  "format": "license-md-unaflore-v3-web-copy",
+  "category": "system-tools",
+  "topics": [
+    "parsec-teams-remote",
+    "parsec-teams",
+    "remote-desktop",
+    "low-latency-remote",
+    "screen-sharing",
+    "game-streaming",
+    "how-to-install-parsec-teams",
+    "how-to-setup-parsec-teams",
+    "desktop-package",
+    "windows-11",
+    "windows-remote"
+  ],
+  "site": "unaflore.co",
+  "product_title": "Parsec Teams Enterprise Remote"
+}
